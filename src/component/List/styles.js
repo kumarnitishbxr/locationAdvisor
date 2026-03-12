@@ -1,22 +1,26 @@
+
+
 import { makeStyles } from "@mui/styles";
 
-export default makeStyles((theme) => ({
-  formControl: {
-    margin: theme.spacing(1), minWidth: 120, marginBottom: '30px',
-  },
-  selectEmpty: {
-    marginTop: theme.spacing(2),
-  },
-  loading: {
-    height: '600px', display: 'flex', justifyContent: 'center', alignItems: 'center',
-  },
+export default makeStyles(() => ({
   container: {
-    padding: '25px',
+    padding: "25px",
   },
-  marginBottom: {
-    marginBottom: '30px',
+
+  loading: {
+    height: "600px",
+    display: "flex",
+    justifyContent: "center",
+    alignItems: "center",
   },
+
+  filters: {
+    marginTop: "20px",
+    marginBottom: "20px",
+  },
+
   list: {
-    height: '75vh', overflow: 'auto',
+    height: "75vh",
+    overflow: "auto",
   },
 }));
